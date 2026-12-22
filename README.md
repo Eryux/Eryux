@@ -1,6 +1,7 @@
 # Hey!
 
-I am a **senior software engineer**. While I am mostly oriented towards **architecture** & **development**, my curiosity and my love for self-hosted solutions drive me to explore many fields.
+I am a **Senior Software Engineer**.
+While I am mostly oriented towards **architecture** & **development**, my curiosity and my love for self-hosted solutions drive me to explore many fields.
 
 ### 🎯 Focus areas
 
