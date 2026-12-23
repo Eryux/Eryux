@@ -1,7 +1,6 @@
 # Hey!
 
-I am a **Senior Software Engineer**.
-While I am mostly oriented towards **architecture** & **development**, my curiosity and my love for self-hosted solutions drive me to explore many fields.
+I am a **Software Engineer** focused on **architecture** and **development**, with a multidisciplinary approach driven by a deep interest in self-hosted solutions.
 
 ### 🎯 Focus areas
 
@@ -21,6 +20,8 @@ While I am mostly oriented towards **architecture** & **development**, my curios
 | **Infrastructure & CI/CD** | Linux, Bash, Proxmox, Docker, Kubernetes, Ansible, GitHub Actions, GitLab CI, Jenkins |
 | **Networking & Security** | NGINX, Traefik, Protocol Buffers, FlatBuffers, Keycloak, OIDC, CAS, Grafana, Zabbix |
 | **3D & Serialization** | Unity3D, OpenGL, Blender |
+
+**non-exhaustive list*
 
 ### 📦 Projects
 
@@ -61,5 +62,5 @@ While I am mostly oriented towards **architecture** & **development**, my curios
   ▄█▄ ▄█▄      Eryux
 ▄█  ▄█▄  █▄    C. Nicolas
 ▀  █████  ▀
-   ▀███▀
+   ▀███▀ bark!
 ```
